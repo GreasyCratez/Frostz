@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "frostz",
+  "kind": "effect",
+  "style": "granular",
+  "family": "Grain",
+  "tags": [
+    "freeze",
+    "looper",
+    "pitch-shifter",
+    "drone",
+    "texture",
+    "sound-design",
+    "experimental",
+    "morphing"
+  ],
+  "clap": [
+    "audio-effect",
+    "granular",
+    "pitch-shifter",
+    "stereo"
+  ],
+  "vst3": "Fx|Delay|Pitch Shift"
+}

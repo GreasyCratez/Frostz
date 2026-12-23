@@ -1,0 +1,47 @@
+{
+  "name": "Frostz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Frsz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "FROSTZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Position"
+    },
+    {
+      "parameter": 2,
+      "label": "Width"
+    },
+    {
+      "parameter": 13,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Pitch"
+    },
+    {
+      "parameter": 3,
+      "label": "Loops"
+    },
+    {
+      "parameter": 5,
+      "label": "Detune"
+    }
+  ],
+  "file32": "VST/frostz-arm32.so",
+  "file64": "VST/frostz-arm64.so",
+  "description": "A freezer for sound design: it keeps the last six seconds, and up to sixteen loops play from the stretch you pick on an XY pad, each at its own pitch, length and place in the stereo field. Press Freeze and the moment stays.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
